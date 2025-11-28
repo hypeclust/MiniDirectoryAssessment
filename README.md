@@ -2,6 +2,13 @@
 
 This repository contains an employee directory solution composed of an ASP.NET Core Web API and a Flutter mobile client. The backend exposes REST endpoints backed by an in-memory data store, while the mobile application consumes those endpoints to present a searchable directory.
 
+# Clone the repository
+
+```bash
+git clone https://github.com/your-username/MiniDirectoryAssessment.git
+cd MiniDirectoryAssessment
+```
+
 ## Project Layout
 
 ```
