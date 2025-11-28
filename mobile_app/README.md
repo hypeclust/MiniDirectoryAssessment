@@ -1,16 +1,19 @@
-# mobile_app
+# Mobile Application
 
-A new Flutter project.
+This folder contains the Flutter client for the Mini Directory project. The application consumes the ASP.NET Core API to display and manage employee information.
 
-## Getting Started
+## Key Features
 
-This project is a starting point for a Flutter application.
+- Employee list backed by the API
+- Detail view with name, role, email
+- Search with incremental filtering
+- Pull-to-refresh
+- Add Employee form that posts to the API (includes duplicate detection on the server)
 
-A few resources to get you started if this is your first Flutter project:
+## Development
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+All setup steps, environment prerequisites, and troubleshooting notes are documented in the repository-level `SETUP.md`. Refer to that document before running `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## App Icon
+
+Guidance for generating platform icons is available in `ICON_SETUP.md`. Place icon assets in `assets/images/` and run `flutter pub run flutter_launcher_icons` to regenerate platform-specific icons.

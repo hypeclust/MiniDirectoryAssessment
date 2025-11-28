@@ -14,9 +14,13 @@ Place your app icon files here:
 
 1. Add your `app_icon.png` file here
 2. (Optional) Add `app_icon_foreground.png` for Android adaptive icon
-3. Run: `flutter pub run flutter_launcher_icons`
+3. Run:
+   ```bash
+   flutter pub run flutter_launcher_icons
+   ```
+4. Rebuild the Flutter app
 
-The icons will be automatically generated for all platforms!
+The command generates platform-specific icons for all targets.
 
 ## Icon Design Tips
 
@@ -25,4 +29,5 @@ The icons will be automatically generated for all platforms!
 - Avoid fine details
 - Test at 48x48 pixels to ensure readability
 - Use the app's theme color (Indigo #6366F1) for consistency
+- See `ICON_SETUP.md` for full instructions and troubleshooting tips
 

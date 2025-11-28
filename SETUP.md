@@ -90,6 +90,7 @@ dotnet run
 - Keep this terminal window open while developing
 - The API listens on port **5150** by default
 - You can test the API by opening `http://localhost:5150/api/employees` in your browser
+- Use `POST /api/employees` to add new entries; the server prevents duplicates by email
 
 ### 2.5 Verify API is Working
 
@@ -178,6 +179,18 @@ You should see:
 - Console shows: `API Base URL: http://...`
 - Employee list loads with 5 employees
 - No connection errors
+
+### 3.7 Customize the App Icon (Optional)
+
+1. Place `app_icon.png` (1024x1024 PNG) inside `mobile_app/assets/images/`
+2. (Optional) Place `app_icon_foreground.png` for Android adaptive icons
+3. Run:
+   ```bash
+   flutter pub run flutter_launcher_icons
+   ```
+4. Rebuild the app
+
+See `ICON_SETUP.md` for detailed design guidelines.
 
 ## Step 4: Network Configuration
 
@@ -375,11 +388,11 @@ MiniDirectoryAssessment/
 
 After setup is complete:
 
-1. ✅ Verify backend is running and accessible
-2. ✅ Verify mobile app connects to backend
-3. ✅ Test all features (list, search, details, add, refresh)
-4. ✅ Check console logs for any errors
-5. ✅ Customize employee data if needed
+1. Verify the backend is running and accessible.
+2. Verify the mobile app connects to the backend.
+3. Test all features (list, search, details, add, refresh).
+4. Check console logs for any errors.
+5. Customize employee data if needed.
 
 ## Additional Resources
 
@@ -387,6 +400,7 @@ After setup is complete:
 - [Flutter Documentation](https://docs.flutter.dev/)
 - [ASP.NET Core Web API](https://docs.microsoft.com/aspnet/core/web-api/)
 - [Flutter HTTP Package](https://pub.dev/packages/http)
+- `ICON_SETUP.md` - App icon generation guide
 
 ## Support
 
@@ -399,5 +413,4 @@ If you encounter issues not covered in this guide:
 
 ---
 
-**Happy Coding! 🚀**
-
+For further assistance, contact the engineering team or refer to the project documentation referenced above.

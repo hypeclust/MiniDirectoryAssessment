@@ -23,7 +23,7 @@ This guide will help you set up a custom app icon for the Mini Directory app.
    flutter run
    ```
 
-**Note:** The `assets/images/` directory has been created. Just add your `app_icon.png` file there!
+**Note:** The `assets/images/` directory already exists. Add `app_icon.png` in that location before running the commands above.
 
 ## Icon Requirements
 
@@ -39,21 +39,21 @@ This guide will help you set up a custom app icon for the Mini Directory app.
 - **Design**: Icon should be centered, with safe zone (inner 66% of image)
 - **Location**: `mobile_app/assets/images/app_icon_foreground.png`
 
-## Icon Design Suggestions
+## Icon Design Guidelines
 
-For "Mini Directory" app, consider:
-- **Directory/Address Book icon**: Simple, recognizable
-- **People/Team icon**: Represents employees
-- **List/Grid icon**: Represents directory structure
-- **Color scheme**: Use indigo (#6366F1) to match app theme
+Recommended attributes for this application:
+- Directory or address-book metaphor to reflect the directory purpose
+- People/team imagery to represent employees
+- List/grid treatment to indicate browsing
+- Indigo (#6366F1) as a primary color to align with the app theme
 
-## Online Icon Generators
+## Icon Creation Resources
 
-If you don't have an icon yet, you can use:
-- [AppIcon.co](https://www.appicon.co/) - Generate from image
-- [IconKitchen](https://icon.kitchen/) - Google's icon generator
-- [Canva](https://www.canva.com/) - Design your own icon
-- [Figma](https://www.figma.com/) - Professional design tool
+When a bespoke icon is not yet available, consider the following tools:
+- [AppIcon.co](https://www.appicon.co/) – generates platform icons from a source image
+- [IconKitchen](https://icon.kitchen/) – Google adaptive icon generator
+- [Canva](https://www.canva.com/) – general design tool
+- [Figma](https://www.figma.com/) – design system tool
 
 ## Manual Icon Setup (Alternative)
 
@@ -105,5 +105,5 @@ The app is configured to use:
 - **Adaptive background color**: #6366F1 (Indigo)
 - **App name**: "Mini Directory"
 
-Once you add your icon files and run the generation command, all platform icons will be created automatically!
+Once the assets are in place, running the launcher icon command will regenerate icons for every supported platform.
 

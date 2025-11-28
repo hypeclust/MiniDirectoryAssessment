@@ -1,6 +1,6 @@
 # Mini Directory Assessment
 
-Simple employee directory that pairs an ASP.NET Core Web API with a Flutter mobile client.
+This repository contains an employee directory solution composed of an ASP.NET Core Web API and a Flutter mobile client. The backend exposes REST endpoints backed by an in-memory data store, while the mobile application consumes those endpoints to present a searchable directory.
 
 ## Project Layout
 
@@ -24,7 +24,8 @@ dotnet restore
 dotnet run
 ```
 
-The API listens on `http://localhost:5150` and is accessible from your network at `http://YOUR_NETWORK_IP:5150`.
+The API listens on `http://localhost:5150` and is accessible from your network at `http://YOUR_NETWORK_IP:5150`.  
+See `SETUP.md` for detailed step-by-step instructions (firewall, network, troubleshooting).
 
 **Note**: Make sure your firewall allows incoming connections on port 5150 if accessing from a network device.
 
@@ -32,8 +33,9 @@ Endpoints:
 
 - `GET /api/employees` – list employees (optional `?search=` query)
 - `GET /api/employees/{id}` – single employee
+- `POST /api/employees` – add employee (server validates duplicates using email)
 
-The API seeds five employees and enables permissive CORS for local development.
+The API seeds five employees, provides permissive CORS for local development, and prevents duplicate entries via email.
 
 ## Running the Flutter App
 
@@ -42,6 +44,8 @@ cd mobile_app
 flutter pub get
 flutter run --dart-define=API_BASE_URL=http://YOUR_NETWORK_IP:5150
 ```
+
+Full setup (including device connectivity notes and icon generation) is described in `SETUP.md` and `ICON_SETUP.md`.
 
 ### Connectivity Notes
 
@@ -74,10 +78,14 @@ Override the default URL via `--dart-define=API_BASE_URL=<value>` when launching
 - Detail screen showing name, role, and email
 - Search-as-you-type filtering
 - Pull-to-refresh to re-request the API
-- Basic loading and error states
+- Add Employee form with validation (API POST + duplicate protection)
+- Basic loading, error, and empty states with retry actions
+- Theming aligned app icon (see `ICON_SETUP.md`)
 
 ## Testing Tips
 
 1. Start the API first (`dotnet run`).
 2. For Android emulators, always use `10.0.2.2` when pointing to localhost.
 3. If you switch networks/devices, update the `API_BASE_URL`.
+
+For more detailed setup and troubleshooting guidance, read `SETUP.md`. To personalize the app icon across platforms, follow `ICON_SETUP.md`.
